@@ -1,0 +1,39 @@
+
+# Git
+.git
+.gitignore
+.github/
+
+# Documentation
+README.md
+LICENSE
+docs/
+
+# Fichiers temporaires
+*.log
+*.tmp
+*.swp
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Fichiers de configuration locaux
+.env
+.env.*
+!.env.example
+
+# Binaires compilés
+server
+*.exe
+*.out
+*.test
+
+# Dépendances et fichiers générés
+vendor/
+
+# Docker
+Dockerfile*
+docker-compose*.yml
+.dockerignore
